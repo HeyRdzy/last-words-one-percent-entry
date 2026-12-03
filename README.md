@@ -6,20 +6,20 @@
 
 ## Entry
 
-> I kept Bay 47 paid till 6 — at 5:59 I spent my last 1% pointing the meter maid at Bay 47.
+> I spent my last 1% letting Bay 47 lapse at 5:59 — and waving over the meter maid.
 
-**89 characters, one line.**
+**81 characters, one line.**
 
 ## Why this line
 
-Two beats, but the second is a genuine reframing, not an escalation of the first.
-Beat 1 sets up a loyal battery doing its job to the very end — keeping the owner's
-parking paid (Bay 47, till 6). Beat 2 is an active betrayal: the battery doesn't
-just stop paying, it defects to the enforcer, spending its last 1% pointing the
-meter maid at Bay 47 — loyal servant turns snitch. The line ends on the punch
-word with the setup echoing in it; there is no explanatory tail spelling out the
-joke. The numbers still pay off (6 vs 5:59), and the angle (parking meter) appears
-in none of the 1,500 field entries — no charger three feet away, no 20/10/5
+Two beats, and the first is the mechanism, not just the setup. Beat 1 is the
+one battery-plausible act: a dying battery letting the parking lapse — its last
+1% is spent not paying, so Bay 47 lapses at 5:59, one minute before the 6 o'clock
+deadline. Beat 2 summons the enforcer: the battery waves over the meter maid,
+so the lapse has a consequence — the betrayal lands because the fine is coming.
+The line ends on the punch noun ("the meter maid"), not on a setup echo. The
+numbers still pay off (6 vs 5:59), and the angle (parking meter) appears in
+none of the 1,500 field entries — no charger three feet away, no 20/10/5
 warnings, no alarm dying, no TikTok scroll.
 
 ## Run

@@ -1,12 +1,13 @@
 // Last Words at One Percent — make.fun entry.
 // Writes exactly one line: the last words of a phone battery at 1%.
-// The battery doesn't let the parking lapse — it spends its last 1%
-// defecting to the enforcer: loyal servant turns snitch on Bay 47.
+// The battery lets the parking lapse — a dying battery causing the lapse
+// is the one battery-plausible act — and waves over the meter maid,
+// the summoned enforcer. Ends on the punch noun.
 // Hard self-gate: 1-200 chars, exactly one line, not only whitespace.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const ENTRY =
-  "I kept Bay 47 paid till 6 — at 5:59 I spent my last 1% pointing the meter maid at Bay 47.";
+  "I spent my last 1% letting Bay 47 lapse at 5:59 — and waving over the meter maid.";
 
 if (ENTRY.length < 1 || ENTRY.length > 200) {
   throw new Error(`entry length ${ENTRY.length} outside 1-200 chars`);
