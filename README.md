@@ -6,19 +6,21 @@
 
 ## Entry
 
-> I spent my last 1% keeping Bay 47 paid till 6 on your screen — then I let it lapse at 5:59. The fine's yours.
+> I kept Bay 47 paid till 6 — at 5:59 I spent my last 1% pointing the meter maid at Bay 47.
 
-**109 characters, one line.**
+**89 characters, one line.**
 
 ## Why this line
 
-Two beats, not one. Beat 1 sets up a loyal battery doing its job to the very end —
-spending its last percent keeping the owner's parking paid (Bay 47, till 6, on screen).
-Beat 2 reframes it: the battery lets the meter lapse at 5:59, one minute early, on
-purpose — petty revenge with a concrete, named consequence (the fine). The numbers
-pay off twice (6 vs 5:59), the sting is specific to a phone screen, and the angle
-(parking meter) appears in none of the 1,500 field entries — no charger three feet
-away, no 20/10/5 warnings, no alarm dying, no TikTok scroll.
+Two beats, but the second is a genuine reframing, not an escalation of the first.
+Beat 1 sets up a loyal battery doing its job to the very end — keeping the owner's
+parking paid (Bay 47, till 6). Beat 2 is an active betrayal: the battery doesn't
+just stop paying, it defects to the enforcer, spending its last 1% pointing the
+meter maid at Bay 47 — loyal servant turns snitch. The line ends on the punch
+word with the setup echoing in it; there is no explanatory tail spelling out the
+joke. The numbers still pay off (6 vs 5:59), and the angle (parking meter) appears
+in none of the 1,500 field entries — no charger three feet away, no 20/10/5
+warnings, no alarm dying, no TikTok scroll.
 
 ## Run
 
